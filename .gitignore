@@ -1,0 +1,11 @@
+node_modules/
+.next/
+*.log
+*.tsbuildinfo
+__pycache__/
+next-env.d.ts
+out/
+.env*
+*.zip
+preview-*.png
+contact-*.png
